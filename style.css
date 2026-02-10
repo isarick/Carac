@@ -1,0 +1,198 @@
+/* Estilo Geral */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f9;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1, h2, h3 {
+  color: #2b1c83;
+}
+
+/* Cabeçalho */
+header {
+  background-color: #a50a0abc;
+  color: #fff;
+  padding: 20px 0;
+}
+
+header h1 {
+  text-align: center;
+  font-size: 2rem;
+}
+
+nav ul {
+  text-align: center;
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #ffcc00;
+}
+
+/* Seção de Introdução */
+.intro {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.intro h2 {
+  font-size: 2rem;
+  color: #2b1c83;
+}
+
+.intro p {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Cards de Curiosidades */
+.curiosidades {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.curiosidade-card {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  max-width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.curiosidade-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.curiosidade-card h2,
+.curiosidade-card h3 {
+  color: #2b1c83;
+  margin-bottom: 15px;
+}
+
+.curiosidade-card p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.curiosidade-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Navegação extra de Curiosidades (se quiser usar links de categorias) */
+.curiosidades-nav {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.curiosidades-nav h2 {
+  font-size: 2rem;
+  color: #2b1c83;
+}
+
+.curiosidades-nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+.curiosidades-nav ul li {
+  margin: 10px 0;
+}
+
+.curiosidades-nav ul li a {
+  color: #2b1c83;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+
+.curiosidades-nav ul li a:hover {
+  color: #ffcc00;
+}
+
+/* Links gerais */
+a {
+  color: #2b1c83;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+a:hover {
+  color: #ffcc00;
+}
+
+/* Botão "voltar ao topo" */
+.back-to-top {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.back-to-top a {
+  color: #2b1c83;
+  
+  font-weight: bold;
+}
+
+.back-to-top a:hover {
+  color: #ffcc00;
+}
+
+/* Rodapé */
+footer {
+  background-color:  #a50a0abc;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .curiosidades {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .curiosidade-card {
+    width: 90%;
+    margin: 15px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .curiosidade-card {
+    width: 100%;
+  }
+}
